@@ -1,0 +1,14 @@
+{
+  "login": "Iniciar sesión",
+  "signUp": "Registrarse",
+  "username": "Nombre de usuario",
+  "password": "Contraseña",
+  "signUpPrompt": "¿No tienes una cuenta? Regístrate",
+  "loginPrompt": "¿Ya tienes una cuenta? Inicia sesión",
+  "counterTitle": "Contador",
+  "count": "Conteo",
+  "error": "Error",
+  "selectLanguage": "Seleccionar idioma",
+  "english": "Inglés",
+  "spanish": "Español"
+}

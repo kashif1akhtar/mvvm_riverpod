@@ -1,0 +1,14 @@
+{
+  "login": "Login",
+  "signUp": "Sign Up",
+  "username": "Username",
+  "password": "Password",
+  "signUpPrompt": "Don't have an account? Sign Up",
+  "loginPrompt": "Already have an account? Login",
+  "counterTitle": "Counter",
+  "count": "Count",
+  "error": "Error",
+  "selectLanguage": "Select Language",
+  "english": "English",
+  "spanish": "Spanish"
+}
